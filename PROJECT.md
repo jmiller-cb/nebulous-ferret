@@ -12,7 +12,7 @@ Take a moment to orient yourself, then work through the steps below in order. Th
 - **Mock API** — Express server on port `4000`
 - **`tests/playwright.config.ts`** — already configured with `baseURL` and auto-start for both servers
 - **`tests/pages/`** — POM shells (`BasePage.ts`, `LoginPage.ts`, `DashboardPage.ts`) with class stubs and `TODO` comments showing where to add things
-- **`tests/fixtures/testData.ts`** — `VALID_USER` and `INVALID_USER` credentials ready to import
+- **`tests/fixtures/testData.ts`** — `VALID_USER` credentials ready to import
 - **`tests/specs/`** — empty, this is where you write your test files
 
 ---
@@ -33,7 +33,6 @@ Take a moment to orient yourself, then work through the steps below in order. Th
   - Create a new spec file (e.g. `login.spec.ts`)
   - Import `LoginPage` and `testData`
   - **Happy path:** log in with `VALID_USER` and assert you land on the dashboard
-  - **Invalid credentials:** log in with `INVALID_USER` and assert the error message is visible
 
 - [ ] **4. Stretch — Dashboard & TodoList**
   - Implement `DashboardPage.ts` locators and methods (follow the `TODO` comments)
