@@ -1,12 +1,3 @@
-
-
-<!-- repo will be used as a live coding interview tool to evaluate a test automation engineer. Task will be to implement a basic Page Object Model and some basic tests. Main signal for interviewers will be how the candidate approaches the task and not about the complexity of the code itself - it should be somewhat straightforward and not have gotchas, etc-->
-
-<!-- Simple UI -->
-<!-- Beginnings Playwright / POM setup -->
-<!-- LIVE coding exercise -->
-<!-- we'll have a mock API for endpoints. Maybe a simple node server / express -->
-
 # Live Coding Exercise: Playwright Page Object Model
 
 Welcome! This exercise asks you to implement a POM-based test suite for a small web app using Playwright. There are no tricks — the goal is to see how you think and work, not to stump you.

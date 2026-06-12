@@ -6,9 +6,7 @@ export class DashboardPage extends BasePage {
     super(page)
 
     // TODO: define your locators here
-    // e.g.
-    //   readonly heading     = this.page.getByTestId('...')
-    //   readonly logoutButton = this.page.getByTestId('...')
+    // heading = this.page.getBy...('...')
   }
 
   // TODO: implement a method to verify the dashboard is visible / loaded

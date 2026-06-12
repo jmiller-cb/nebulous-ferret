@@ -3,3 +3,5 @@ dist/
 .playwright/
 playwright-report/
 test-results/
+
+talk.md

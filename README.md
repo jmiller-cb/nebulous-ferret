@@ -1,6 +1,5 @@
 A live coding exercise for Senior QA Automation Engineer candidates. The repo contains a small React + Node.js web app and a scaffolded Playwright test suite. The candidate's objective is to implement a Page Object Model (POM) and write end-to-end tests against the app during the interview session.
 
-Interviewers should focus on how the candidate approaches the task — how they read unfamiliar code, structure their POM, and reason about test coverage — rather than on whether every stretch goal is finished.
 
 ---
 
